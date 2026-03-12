@@ -1,4 +1,3 @@
-# synthesis
 # 🦾 OpenClaw Financial Agent
 
 An autonomous AI agent built on [OpenClaw](https://github.com/openclaw) that handles **secure financial transactions** and **hackathon registration** — scoped delegations, on-chain settlement, and browser automation in one stack.
